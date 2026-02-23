@@ -1,0 +1,24 @@
+{
+  "name": "simple-product-mpc",
+  "version": "1.0.0",
+  "description": "mpc simple de ejemplo para consulta de stock de productos",
+  "homepage": "https://github.com/Redrb/simple-product-mpc#readme",
+  "bugs": {
+    "url": "https://github.com/Redrb/simple-product-mpc/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Redrb/simple-product-mpc.git"
+  },
+  "license": "ISC",
+  "author": "Oscar Bardales",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  }
+}
