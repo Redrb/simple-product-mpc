@@ -31,17 +31,8 @@ npm install
 # instalar ts-node globalmente (opcional)
 npm install -g ts-node typescript
 
-# ejecutar con npx (sin instalación global)
-npx ts-node main.ts
-```
-
-Nota: si prefieres compilar con `tsc` y luego ejecutar con `node`, inicializa `tsconfig.json` y compila:
-
-```bash
-npx tsc --init
-npx tsc
-node ./dist/main.js
-```
+# ejecutar con npm en modo inspector
+npm run start
 
 **Uso**
 
@@ -63,29 +54,13 @@ Ejemplo de payload (conceptual) que el cliente MCP enviaría a la herramienta:
 - [main.ts](main.ts) — punto de entrada con la creación del `McpServer`, registro de la herramienta `get_product_stock` y conexión por `StdioServerTransport`.
 - [package.json](package.json) — metadatos y dependencias.
 
-**Scripts**
-Actualmente el `package.json` solo incluye el script `test` por defecto. Para ejecutar localmente (sin agregar scripts) puedes usar `npx ts-node main.ts` después de instalar dependencias.
-
-Si quieres agregar scripts útiles al `package.json`, ejemplo recomendado:
-
-```json
-"scripts": {
-	"start": "npx ts-node main.ts",
-	"build": "tsc",
-	"test": "echo \"Error: no test specified\" && exit 1"
-}
-```
 
 **Notas y recomendaciones**
 - El ejemplo devuelve todo el JSON de `https://dummyjson.com/products`. Para un uso real, filtra y formatea la respuesta para devolver solo la información necesaria (stock, id, nombre, precio).
 - Considera agregar manejo de configuración (variables de entorno) y pruebas automáticas.
 
 **Autor**
-- Oscar Bardales (según `package.json`).
+- Oscar Bardales Minchán.
 
 **Licencia**
 - Revisar el campo `license` en [package.json](package.json) (actualmente `ISC`).
-
-Si quieres, puedo:
-- Actualizar el `package.json` agregando scripts útiles (`start`, `build`).
-- Añadir un `tsconfig.json` y/o `devDependencies` para facilitar ejecución local.
